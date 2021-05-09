@@ -44,6 +44,21 @@ Resultados esperados: se espera que la aplicación permita el ingreso y habilite
 
 ### 3. Crear Page
 
+### 3.1. Crear una página y publicarla exitosamente
+Descripción: En este escenario, se inicia sesión con las credenciales establecidas, se abre la sección de Page, se da clic en crear una nueva página, se agrega un título aleatorio y una línea de texto, también aleatorio. Posterior se da clic en el botón publicar, se confirma su publicación inmediata y se regresa a la página anterior.
+
+Resultados: Se espera encontrar en la lista de páginas, la recien creada con el nombre aleatorio dado.
+
+### 3.2. Crear una página y programar su publicación para futuro
+Descripción: En este escenario, se inicia sesión con las credenciales establecidas, se abre la sección de Page, se da clic en crear una nueva página, se agrega un título aleatorio y una línea de texto, también aleatorio. Posterior se da clic en el botón publicar, se elige la opción para publicarla en el futuro y se confirma la selección.
+
+Resultados: Se espera encontrar en la lista de páginas, la recien creada con el nombre aleatorio dado.
+
+### 3.3. Crear una página en borrador
+Descripción: En este escenario, se inicia sesión con las credenciales establecidas, se abre la sección de Page, se da clic en crear una nueva página, se agrega un título aleatorio y una línea de texto, también aleatorio. Se regresa a la página anterior sin necesidad de publicarla.
+
+Resultado: Se espera encontrar en la lista de páginas, la página en borrador con el nombre aleatorio dado.
+
 ### 4. Crear Tag
 
 #### 4.1. Creación de un Tag con nombre, slug y descripción
