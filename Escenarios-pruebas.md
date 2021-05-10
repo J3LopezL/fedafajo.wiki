@@ -44,22 +44,22 @@ Resultados esperados: se espera que la aplicación permita el ingreso y habilite
 
 ### 3. Crear Page
 
-### 3.1. Crear una página y publicarla exitosamente
+#### 3.1. Crear una página y publicarla exitosamente
 Descripción: En este escenario, se inicia sesión con las credenciales establecidas, se abre la sección de Page, se da clic en crear una nueva página, se agrega un título aleatorio y una línea de texto, también aleatorio. Posterior se da clic en el botón publicar, se confirma su publicación inmediata y se regresa a la página anterior.
 
 Resultados: Se espera encontrar en la lista de páginas, la recien creada con el nombre aleatorio dado.
 
-### 3.2. Crear una página y programar su publicación para futuro
+#### 3.2. Crear una página y programar su publicación para futuro
 Descripción: En este escenario, se inicia sesión con las credenciales establecidas, se abre la sección de Page, se da clic en crear una nueva página, se agrega un título aleatorio y una línea de texto, también aleatorio. Posterior se da clic en el botón publicar, se elige la opción para publicarla en el futuro y se confirma la selección.
 
 Resultados: Se espera encontrar en la lista de páginas, la recien creada con el nombre aleatorio dado.
 
-### 3.3. Crear una página en borrador
+#### 3.3. Crear una página en borrador
 Descripción: En este escenario, se inicia sesión con las credenciales establecidas, se abre la sección de Page, se da clic en crear una nueva página, se agrega un título aleatorio y una línea de texto, también aleatorio. Se regresa a la página anterior sin necesidad de publicarla.
 
 Resultado: Se espera encontrar en la lista de páginas, la página en borrador con el nombre aleatorio dado.
 
-### 3.4 Crear una página, editar la primera página de la lista y descartar cambios
+#### 3.4 Crear una página, editar la primera página de la lista y descartar cambios
 Descripción: En este escenario, se inicia sesión con las credenciales establecidas, se abre la sección de Page, se da clic en crear una nueva página, se agrega un título aleatorio y una línea de texto, también aleatorio. Se regresa a la página anterior posterior a su publicación. Se da clic en el primer elemento de la lista de páginas, se modifica el título de la página y se descartan los cambios al regresar.
 
 Resultado: Se espera encontrar en la lista de páginas, la página inicialmente creada sin la modificación hecha al título
@@ -91,3 +91,12 @@ Descripción: Para este escenario, se debe iniciar sesión con las credenciales 
 Resultados esperados: Tras la ejecución del procedimiento de creación, al revisar la sección Tags, se espera que no exista ningún elemento con el nombre y slug correspondiente al Tag que se acaba de intentar crear.
 
 ### 5. Modificar Post
+
+#### 5.1. Modificación del título de un Post
+
+Descripción: para este escenario, se debe iniciar sesión con las credenciales de administrador, ir a la sección de Post, seleccionar el primer Post de la lista, se agrega al final del título la frase "by Team 4" y se actualiza.
+ 
+Resultados esperados: Al listar los Post, debe aparecer el Post editado cuyo título esta complementado con la frase " by Team 4".
+
+#### 5.2. ?
+
