@@ -59,6 +59,11 @@ Descripción: En este escenario, se inicia sesión con las credenciales establec
 
 Resultado: Se espera encontrar en la lista de páginas, la página en borrador con el nombre aleatorio dado.
 
+### 3.4 Crear una página, editar la primera página de la lista y descartar cambios
+Descripción: En este escenario, se inicia sesión con las credenciales establecidas, se abre la sección de Page, se da clic en crear una nueva página, se agrega un título aleatorio y una línea de texto, también aleatorio. Se regresa a la página anterior posterior a su publicación. Se da clic en el primer elemento de la lista de páginas, se modifica el título de la página y se descartan los cambios al regresar.
+
+Resultado: Se espera encontrar en la lista de páginas, la página inicialmente creada sin la modificación hecha al título
+
 ### 4. Crear Tag
 
 #### 4.1. Creación de un Tag con nombre, slug y descripción
