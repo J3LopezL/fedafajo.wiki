@@ -13,7 +13,7 @@ Repositorio pruebas E2E MISO 2021.
 
 ## Escenarios probados de la aplicación Ghost 3.3.0 
 
-### 1. Inicio de sesión
+### 1. Inicio de sesión [José](https://github.com/J3LopezL)
 
 #### 1.1. Iniciar sesión con un usuario en blanco y clave.
 
@@ -40,9 +40,9 @@ Descripción: en este escenario, se quiere iniciar sesión en Ghost con un usuar
 Resultados esperados: se espera que la aplicación permita el ingreso y habilite las funcionalidades del administrador. Se observa que al hacer clic cambia la pantalla a la sección del administrador de contenidos, se pueden observar los menús de gestión de contenido y en la parte inferior izquierda el usuario que esta logueado, se finaliza el escenario cerrando la sesión del administrador.
 
 
-### 2. Crear Post
+### 2. Crear Post [Felix](https://github.com/Acer0Felix)
 
-### 3. Crear Page
+### 3. Crear Page [Fabio](https://github.com/fabiobernalt)
 
 #### 3.1. Crear una página y publicarla exitosamente
 Descripción: En este escenario, se inicia sesión con las credenciales establecidas, se abre la sección de Page, se da clic en crear una nueva página, se agrega un título aleatorio y una línea de texto, también aleatorio. Posterior se da clic en el botón publicar, se confirma su publicación inmediata y se regresa a la página anterior.
@@ -64,7 +64,7 @@ Descripción: En este escenario, se inicia sesión con las credenciales establec
 
 Resultado: Se espera encontrar en la lista de páginas, la página inicialmente creada sin la modificación hecha al título
 
-### 4. Crear Tag
+### 4. Crear Tag [Daniel](https://github.com/df-garcia)
 
 #### 4.1. Creación de un Tag con nombre, slug y descripción
 
@@ -90,7 +90,7 @@ Descripción: Para este escenario, se debe iniciar sesión con las credenciales 
  
 Resultados esperados: Tras la ejecución del procedimiento de creación, al revisar la sección Tags, se espera que no exista ningún elemento con el nombre y slug correspondiente al Tag que se acaba de intentar crear.
 
-### 5. Modificar Post
+### 5. Modificar Post [José]()
 
 #### 5.1. Modificación del título de un Post
 
@@ -98,5 +98,5 @@ Descripción: para este escenario, se debe iniciar sesión con las credenciales 
  
 Resultados esperados: Al listar los Post, debe aparecer el Post editado cuyo título esta complementado con la frase " by Team 4".
 
-#### 5.2. ?
+#### 5.2. 
 
