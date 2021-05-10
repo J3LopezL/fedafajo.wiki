@@ -7,3 +7,11 @@ Al inicio del desarrollo de las actividades de esta semana, se escogió Cypress 
 Debido a estos inconvenientes, el uso de Cypress para para el desarrollo de las actividades de esta semana fue descartado, y se consideró Puppeteer como segunda herramienta a utilizar.
 
 # Pros y Contras de Puppeteer
+
+Siguiendo el modelo de la industra de pruebas, se hace el uso del framework [Jest](https://jestjs.io/), que nos permite agregar métodos descriptivos y la pre y post configuración de la prueba. La documentación de Jest muestra que es posible integrarlo con [Puppeteer](https://jestjs.io/docs/puppeteer). 
+
+La combinación de estos dos frameworks de trabajo realmente disminuyó en gran medida los errores inesperados que se evidenciaron con Cypress.
+
+Las dificultades que se presentaron fueron al momento de seleccionar elementos de la página que no contienen un id. Para esto Puppeteer provee con métodos para aplicar XPath pero aún así complejos de depurar para conocer si se está haciendo el proceso correctamente. En cada iteración para conocer si el método o la forma era correcta, era correr toda la prueba nuevamente.
+
+Sin ahondar mucho en el framework de Puppeteer, con los métodos más comunes de este se pudo crear los escenarios de pruebas necesarios para su correcta ejecución.
