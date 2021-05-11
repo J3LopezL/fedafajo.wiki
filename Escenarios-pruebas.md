@@ -42,6 +42,30 @@ Resultados esperados: se espera que la aplicación permita el ingreso y habilite
 
 ### 2. Crear Post [Felix](https://github.com/Acer0Felix)
 
+#### 2.1. Crear un Post
+
+Descripción: Se accede a la página de Ghost 3.3.0 con las credenciales definidas, y en el menú vertical seleccionamos la opción “Post” para crear un nuevo post, dando click. El titulo de la prueba que se agrega es aleatorio al igual que dos líneas de texto aleatorias. Y se regresa al punto de inicio, debe aparecer como “draft”.
+
+Resultado Esperado: El post creado en la página de post draft.
+
+#### 2.2. Crear un Post y Publicarlo 
+
+Descripción: Se accede a la página de Ghost 3.3.0 con las credenciales definidas, y en el menú vertical seleccionamos la opción “Post” para crear un nuevo post, dando click. El titulo de la prueba que se agrega es aleatorio al igual que dos líneas de texto aleatorias. Y se finaliza con publicar de forma automática y regresa al punto de inicio.
+
+Resultado Esperado: El post creado en la página de post publicados.
+
+#### 2.3. Crear un Post y Publicarlo de forma programada: 
+
+Descripción: Se accede a la página de Ghost 3.3.0 con las credenciales definidas, y en el menú vertical seleccionamos la opción “Post” para crear un nuevo post, dando click. El titulo de la prueba que se agrega es aleatorio al igual que dos líneas de texto aleatorias. Y se finaliza con publicar de forma programada con fecha y hora aleatoria y regresa al punto de inicio.
+
+Resultado Esperado: El post creado en la página del listado de post con estado programado.
+
+#### 2.4. Crear un Post y intentar publicarlo pero cancelar: 
+
+Descripción: Se accede a la página de Ghost 3.3.0 con las credenciales definidas, y en el menú vertical seleccionamos la opción “Post” para crear un nuevo post, dando click. El titulo de la prueba que se agrega es aleatorio al igual que dos líneas de texto aleatorias. Y se finaliza accediendo a publicar, pero se da click en cancelar y regresa al punto de inicio.
+
+Resultado Esperado: El post creado como borrador sin publicar.
+
 ### 3. Crear Page [Fabio](https://github.com/fabiobernalt)
 
 #### 3.1. Crear una página y publicarla exitosamente
