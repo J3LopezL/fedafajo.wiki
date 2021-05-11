@@ -116,11 +116,15 @@ Resultados esperados: Tras la ejecución del procedimiento de creación, al revi
 
 ### 5. Modificar Post [José]()
 
-#### 5.1. Modificación del título de un Post
+#### 5.1. Modificación del título de un Post [Fabio]()
 
 Descripción: para este escenario, se debe iniciar sesión con las credenciales de administrador, ir a la sección de Post, seleccionar el primer Post de la lista, se agrega al final del título la frase "by Team 4" y se actualiza.
  
 Resultados esperados: Al listar los Post, debe aparecer el Post editado cuyo título esta complementado con la frase " by Team 4".
 
-#### 5.2. 
+#### 5.2. Modificación del título de un Post [Daniel]()
+
+Descripción: para este escenario, se debe iniciar sesión con las credenciales de administrador, ir a la sección de Post, seleccionar el primer Post de la lista, eliminar el contenido del nombre del Post y guardar el recurso.
+ 
+Resultados esperados: Al listar los Post, debe aparecer el Post editado cuyo título es "(Untitled)".
 
