@@ -19,4 +19,4 @@ Repositorio pruebas E2E MISO 2021.
 ### 4. Crear una etiqueta (Tag).
 ### 5. Modificar una entrada (Post).
 
-### [Ir a los escenarios](https://github.com/J3LopezL/fedafajo/wiki/Escenariospruebas)
+### [Ir a los escenarios](https://github.com/J3LopezL/fedafajo/wiki/Escenarios-pruebas)
