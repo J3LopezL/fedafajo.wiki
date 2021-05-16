@@ -15,3 +15,11 @@ La combinación de estos dos frameworks de trabajo realmente disminuyó en gran 
 Las dificultades que se presentaron fueron al momento de seleccionar elementos de la página que no contienen un id. Para esto Puppeteer provee con métodos para aplicar XPath pero aún así complejos de depurar para conocer si se está haciendo el proceso correctamente. En cada iteración para conocer si el método o la forma era correcta, era correr toda la prueba nuevamente.
 
 Sin ahondar mucho en el framework de Puppeteer, con los métodos más comunes de este se pudo crear los escenarios de pruebas necesarios para su correcta ejecución.
+
+|Pros|Contra|
+|---|---|
+|Es un framework de pruebas más ligero que Cypress|Puppeteer no es una herramienta tan completa como Cypress y, además, carece de ciertas características que vienen por defecto en esta última. |
+|Puppeteer se puede integrar con Jest para realizar configuraciones pre y post ejecuciones|De querer tener estas características hay que desarrollaras manualmente o hacer uso de otras librerías como en este caso Jest como un _test runner_|
+|Errores evidenciados en Cypress no fueron encontrados con Jest + Puppeteer |Para la versión 3.42.5 se evidenciaron errores con el cambio de versión que no fueron posibles solucionar y tocó buscar forma de sobrepasarlos u omitir en la ejecución de la prueba. |
+|Es buena para escenarios de pruebas en aplicaciones pequeñas o que no requieran de mucha complejidad| Requiere de experiencia en desarrollo de aplicaciones backend con Node.js si se requiere más configuración|
+|Hacer uso de funciones de `click()`, `type()`, `screenshot()` son bastante sencillas de usar | Selección de elementos que no tengan un identificador único o algún atributo en particular son difícil de seleccionar, cosa que con Cypress, por ser un framework más robusto, se tienen más opciones|
