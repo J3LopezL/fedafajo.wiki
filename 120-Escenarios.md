@@ -35,6 +35,6 @@ Para la creación del usuario administrador de la aplicación Ghost y como prueb
 
 Actualmente el archivo contiene 16 registros, 15 de los cuales son datos fallidos (pruebas negativas) y el último registro contiene los datos validos para el registro del usuario que se utilizará en las pruebas.
 
-En un segundo set de pruebas, utilizando la herramienta de generación aleatoria de datos faker, se hace un ataque de fuerza bruta intentando adivinar el usuario y la contraseña para ingresar a la aplicación.
+En un segundo set de pruebas, utilizando la herramienta de generación aleatoria de datos faker, se hace un ataque de fuerza bruta intentando adivinar el usuario y la contraseña para ingresar a la aplicación. La variable numFaker define el número de intentos, actualmente esta en 10.
 
 Finalmente, utilizando el usuario administrador se utiliza faker para generar la contraseña y así obtener acceso a la aplicación, cabe anotar que para el segundo y tercer set de pruebas los casos representan pruebas negativas, sin embargo dado que se trata de ingreso de datos aleatorios, podría llagar a obtener acceso, caso en el cual se reportaría una falla en la prueba.  
