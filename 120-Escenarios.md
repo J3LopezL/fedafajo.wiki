@@ -18,7 +18,7 @@ Cada una de las pruebas puede ser ajustada en la cantidad de datos que se van ut
 
 # Ejecución propuesta
 
-## Realizar el paso de instalación mencionado en el paso #1 en el Readme.md en el repo y la instalación de los paquetes con `npm install`
+### Realizar el paso de instalación mencionado en el paso #1 en el Readme.md en el repo y la instalación de los paquetes con `npm install`
 
 ```
 npm run test:user
