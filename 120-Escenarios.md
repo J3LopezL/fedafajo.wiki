@@ -33,7 +33,7 @@ Nota: la información almacenada en los archivos utilizados en las pruebas aprio
 
 Para la creación del usuario administrador de la aplicación Ghost y como prueba para validar el registro de usuario y contraseña se utiliza el archivo loginData.js, un archivo de configuración mixta, información manual y datos obtenidos de la herramienta mockaroo.
 
-Actualmente el archivo contiene 16 registros, 15 de los cuales son datos fallidos (pruebas negativas) y el último registro contiene los datos validos para el registro del usuario que se utilizará en las pruebas.
+Actualmente el archivo contiene 15 registros, 14 de los cuales son datos fallidos (pruebas negativas) y el último registro contiene los datos validos para el registro del usuario que se utilizará en las pruebas. Se Descarta el usuario vacío y password vacío, no pasa y genera vario errores al validar.
 
 En un segundo set de pruebas, utilizando la herramienta de generación aleatoria de datos faker, se hace un ataque de fuerza bruta intentando adivinar el usuario y la contraseña para ingresar a la aplicación. La variable numFaker define el número de intentos, actualmente esta en 10.
 
