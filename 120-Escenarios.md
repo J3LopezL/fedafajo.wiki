@@ -29,13 +29,13 @@ npm run test:login
 ```
 
 # 1. Pruebas apriori.
-- Las pruebas se realizan utilizando los archivos `loginData.js`, `login-test-data.json`, `tag-test-data.json`, `post-test-data.json` y `page-test-data.json`, información utilizada para las pruebas regsitro, login, tags, post y page.
+- Las pruebas se realizan utilizando los archivos `loginData.js`, `login-test-data.json`, `tag-test-data.json`, `post-test-data.json` y `page-test-data.json`, información utilizada para las pruebas regsitro, login, tags, post y page. En total existen 30 escenarios que consumen este tipo de datos.
 
 Los datos contenidos en los archivos pueden ser reemplazados conservando la misma estructura.
 
 # 2. Pruebas seudo aleatorias.
 
-- Las pruebas emplean datos generados aleatoriamente a través de una APIs de mockaroo, APIs administradas por el modulo central y desde las cuales se obtiene la información para la creación de tags, posts y pages.
+- Las pruebas emplean datos generados aleatoriamente a través de una APIs de mockaroo, APIs administradas por el modulo central y desde las cuales se obtiene la información para la creación de tags, posts y pages. En total existen 30 escenarios que consumen este tipo de datos.
 
 Las APIs utilizados son:
 
@@ -45,7 +45,7 @@ pages: https://my.api.mockaroo.com/page.json?key=343e4d20<br>
 
 # 3. Pruebas aleatorias.
 
-- Las pruebas se realizan utilizando la herramienta Faker y los datos se obtienen en el momento de la ejecución de las pruebas en la validación de usuarios y creación de tags, posts y pages.
+- Las pruebas se realizan utilizando la herramienta Faker y los datos se obtienen en el momento de la ejecución de las pruebas en la validación de usuarios y creación de tags, posts y pages. En total existen 30 escenarios que consumen este tipo de datos.
 
 # Pruebas Usuario y Login.
 
