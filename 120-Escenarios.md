@@ -29,7 +29,7 @@ npm run test:login
 ```
 
 # 1. Pruebas apriori.
-- Las pruebas se realizan utilizando los archivos loginData.js,login-test-data.json, tag-test-data.json, post-test-data.json y page-test-data.json, información utilizada para las pruebas regsitro, login, tags, post y page.
+- Las pruebas se realizan utilizando los archivos `loginData.js`, `login-test-data.json`, `tag-test-data.json`, `post-test-data.json` y `page-test-data.json`, información utilizada para las pruebas regsitro, login, tags, post y page.
 
 Los datos contenidos en los archivos pueden ser reemplazados conservando la misma estructura.
 
