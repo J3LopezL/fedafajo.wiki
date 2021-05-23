@@ -27,9 +27,9 @@ Los datos contenidos en los archivos pueden ser reemplazados conservando la mism
 
 Las APIs utilizados son:
 
-tags: https://my.api.mockaroo.com/valid_tags.json?key=4a5d83e0
-posts: https://my.api.mockaroo.com/posts.json?key=343e4d20
-pages: https://my.api.mockaroo.com/page.json?key=343e4d20
+tags: https://my.api.mockaroo.com/valid_tags.json?key=4a5d83e0<br>
+posts: https://my.api.mockaroo.com/posts.json?key=343e4d20<br>
+pages: https://my.api.mockaroo.com/page.json?key=343e4d20<br>
 
 # 3. Pruebas aleatorias.
 
