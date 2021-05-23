@@ -14,7 +14,19 @@ Wiki pruebas E2E MISO 2021.
 
 Para la realización de las pruebas se tiene un modulo centralizado (test-data) que gestiona los archivos, APIs y datos aleatorios requeridos.
 
-Cada una de las pruebas puede ser ajustada en la cantidad de datos que se van utilizar a través de la variable number. El modulo de administración se encarga de gestionar los datos, en el caso que los datos excedan los solicitados, se manejan en forma cíclica, es decir, se retomará nuevamente la información.
+Cada una de las pruebas puede ser ajustada en la cantidad de datos que se van utilizar a través de la variable `number` al interior de cada prueba. El modulo de administración se encarga de gestionar los datos, en el caso que los datos excedan los solicitados, se manejan en forma cíclica, es decir, se retomará nuevamente la información.
+
+# Ejecución propuesta
+
+## Realizar el paso de instalación mencionado en el paso #1 en el Readme.md en el repo y la instalación de los paquetes con `npm install`
+
+```
+npm run test:user
+npm run test:tag
+npm run test:post
+npm run test:page
+npm run test:login
+```
 
 # 1. Pruebas apriori.
 - Las pruebas se realizan utilizando los archivos loginData.js,login-test-data.json, tag-test-data.json, post-test-data.json y page-test-data.json, información utilizada para las pruebas regsitro, login, tags, post y page.
