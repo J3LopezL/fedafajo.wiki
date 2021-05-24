@@ -60,3 +60,7 @@ Finalmente, utilizando el usuario administrador se utiliza faker para generar la
 # Pruebas de Creación de Tags.
 
 Para la creación de Tags se planteó la generación de 10 escenarios de cada tipo. Para el caso de los escenarios con datos a-priori, se cuenta con un fichero en el proyecto que contiene diferentes casos de prueba que pueden ser utilizados como insumo para pruebas negativas sobre la funcionalidad. En segundo lugar, para el caso de los escenarios que utilizan un pool de datos dinámico aleatorio, se consume un API de generación de datos creado en Mockaroo al inicio de cada ejecución. Finalmente, para la ejecución de los escenarios de prueba con datos aleatorios se hizo uso del paquete faker, el cual permite generar datos de forma aleatoria en tiempo de ejecución. En este punto, vale la pena resaltar que para cada uno de los escenario de prueba de la funcionalidad de creación de tags se incluyeron los campos asociados al nombre, descripción, slug y color, así como un campo adicional asociado a la validez del Tag a crear.
+
+## Evidencias
+
+![Pruebas usuario](https://github.com/J3LopezL/Imagenes/blob/main/user.png)<br>![Pruebas post](https://github.com/J3LopezL/Imagenes/blob/main/post.png)![Pruebas tag](https://github.com/J3LopezL/Imagenes/blob/main/tag.png)<br>![Pruebas page](https://github.com/J3LopezL/Imagenes/blob/main/page.png)![Pruebas login](https://github.com/J3LopezL/Imagenes/blob/main/login.png)
