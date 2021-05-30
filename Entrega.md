@@ -15,6 +15,9 @@
 
 1. [Estrategia de pruebas]()
 2. [Inventario de Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/f_bernal_uniandes_edu_co/Documents/Entrega%20Final/Entrega%20Final/Inventario%20Pruebas%20Exploratorias.xlsx?d=w88a092be58ad4931a20e928955a3f6de&csf=1&web=1&e=QNYnhh)
-3. [Código para el Desarrollo de Pruebas]()
+3. Código para el Desarrollo de Pruebas.
+- Las pruebas exploratorias se realizaron en forma manual.
+- Las pruebas de reconocimiento se utilizó la aplicación RIPuppet. El reporte puede ser consultado [Aquí](https://github.com/J3LopezL/fedafajo/tree/main/Semana8/results/2021-05-27T19.01.15.507Z/chromium)
+
 4. [Vídeo Estrategias de Pruebas]()
 5. [Reporte de Incidencias](https://github.com/J3LopezL/fedafajo/issues)
