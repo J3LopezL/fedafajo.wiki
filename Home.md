@@ -1,5 +1,5 @@
-# Grupo de trabajo
-## Pruebas de extremo a extremo utilizando las herramientas Kraken y Puppeteer.
+# Grupo de trabajo 4
+## Pruebas Automatizadas de Software.
 
 |Nombre| email|
 |---|---|
@@ -8,4 +8,4 @@
 | Félix Edilson Acero Joya | acerofel@uniandes.edu.co |
 | José Libardo López Lesmes | jl.lopez77@uniandes.edu.co |
 
-Repositorio pruebas E2E MISO 2021.
+MISO 2021.
