@@ -1,0 +1,20 @@
+# Estrategia de pruebas para la aplicación Ghost 3.42.5.
+## Grupo de trabajo 4
+
+|Nombre| email|
+|---|---|
+| Daniel García| df.garcia@uniandes.edu.co |
+| Fabio Julian Bernal Tibavisco | f.bernal@uniandes.edu.co |
+| Félix Edilson Acero Joya | acerofel@uniandes.edu.co |
+| José Libardo López Lesmes | jl.lopez77@uniandes.edu.co |
+
+## Maestría Ingeniería de Software (MISO 2021)
+## Pruebas Automatizadas de Software
+
+# Trabajo final.
+
+1. [Estrategia de pruebas]()
+2. [Inventario de Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/f_bernal_uniandes_edu_co/Documents/Entrega%20Final/Entrega%20Final/Inventario%20Pruebas%20Exploratorias.xlsx?d=w88a092be58ad4931a20e928955a3f6de&csf=1&web=1&e=QNYnhh)
+3. [Código para el Desarrollo de Pruebas]()
+4. [Vídeo Estrategias de Pruebas]()
+5. [Reporte de Incidencias](https://github.com/J3LopezL/fedafajo/issues)
