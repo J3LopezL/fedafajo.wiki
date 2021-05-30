@@ -18,7 +18,8 @@
 3. Código para el Desarrollo de Pruebas.
 - Las pruebas exploratorias se realizaron en forma manual.
 - Las pruebas de reconocimiento se utilizaron con la herramienta RIPuppet.<br>El reporte puede ser consultado [Aquí](https://github.com/J3LopezL/fedafajo/tree/main/Semana8/results/2021-05-27T19.01.15.507Z/chromium)<br>Para su visualización y ejecución de la prueba, revise el correspondiente Readme [Aquí](https://github.com/J3LopezL/fedafajo/edit/main/Semana8/README.md).
-- Las pruebas funcionales están desarrolladas con la herramienta Puppeteer.<br> Para la ejecución de las pruebas las debe realizar desde la capeta Puppeteer del presente repositorio.<br> Para su ejecución siga las instrucciones del Readmi [Aquí](https://github.com/J3LopezL/fedafajo/edit/main/Puppeteer).
+- Las pruebas funcionales están desarrolladas con la herramienta Puppeteer.<br> Para la ejecución de las pruebas las debe realizar desde la capeta Puppeteer del presente repositorio.<br> Para su ejecución siga las instrucciones del Readme [Aquí](https://github.com/J3LopezL/fedafajo/edit/main/Puppeteer).
+- Las pruebas de regresión Visual se realizarán con las herramientas Puppeteer y Resemble sobre las versiones 3.3.0 y 3.42.5 de Ghost.<br> Para la ejecución de las pruebas, siga las instrucciones de Readme [Aquí](https://github.com/J3LopezL/fedafajo/tree/main/Resemble).
 
 4. [Vídeo Estrategias de Pruebas]()
 5. [Reporte de Incidencias](https://github.com/J3LopezL/fedafajo/issues)
